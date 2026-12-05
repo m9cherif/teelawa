@@ -1,7 +1,7 @@
 name: teelawa
 description: "Teelawa — a complete Quran app: Mushaf reader, word-synced recitation, memorization, AI tafsir, OCR scanning and realtime speech-to-text practice."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.11.0
