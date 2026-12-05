@@ -101,11 +101,15 @@ jobs:
           zip -r teelawa-linux.zip teelawa-linux
           zip -r teelawa-windows.zip teelawa-windows
           zip -r teelawa-web.zip teelawa-web
+      - name: Name Android release assets
+        run: |
+          cp artifacts/teelawa-android/flutter-apk/app-release.apk "teelawa-${GITHUB_REF_NAME}.apk"
+          cp artifacts/teelawa-android/bundle/release/app-release.aab "teelawa-${GITHUB_REF_NAME}.aab"
       - uses: softprops/action-gh-release@v2
         with:
           files: |
-            artifacts/teelawa-android/flutter-apk/app-release.apk
-            artifacts/teelawa-android/bundle/release/app-release.aab
+            teelawa-${{ github.ref_name }}.apk
+            teelawa-${{ github.ref_name }}.aab
             artifacts/teelawa-linux.zip
             artifacts/teelawa-windows.zip
             artifacts/teelawa-web.zip
