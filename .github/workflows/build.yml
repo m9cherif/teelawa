@@ -104,8 +104,8 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           files: |
-            artifacts/teelawa-android/app-release.apk
-            artifacts/teelawa-android/app-release.aab
+            artifacts/teelawa-android/flutter-apk/app-release.apk
+            artifacts/teelawa-android/bundle/release/app-release.aab
             artifacts/teelawa-linux.zip
             artifacts/teelawa-windows.zip
             artifacts/teelawa-web.zip
